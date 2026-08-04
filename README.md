@@ -1,2 +1,3 @@
 # arduino-project
 Projede amacımız arduino tabanlı araç kontrolünü sağlamak.
+ilk olarak motorların çalışıp çalışmadığını anlamak için böyle bir kodlama yaptık ve...
